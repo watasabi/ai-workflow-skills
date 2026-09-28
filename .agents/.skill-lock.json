@@ -1,42 +1,12 @@
 {
   "version": 3,
   "skills": {
-    "proj-specs-testing": {
-      "name": "proj-specs-testing",
+    "tool-databricks": {
+      "name": "tool-databricks",
       "source": "local",
-      "content_hash": "27f6d9f1ac674dd1ced859b733569e505abd5dd9c7ddcd320907dfc0193f5381",
-      "installed_at": "2026-05-26T19:44:59.742779566+00:00",
-      "updated_at": "2026-09-11T22:52:52.835103470+00:00",
-      "agents": [
-        "cursor",
-        "claude-code"
-      ],
-      "method": "copy",
-      "global": false,
-      "version": "1.0.0",
-      "catalog_label": "catalog"
-    },
-    "proj-specs-debug": {
-      "name": "proj-specs-debug",
-      "source": "local",
-      "content_hash": "c3d2d55593bb08b0c4b78e6357fd641923703cd8555d31ddb90352815a620f8a",
-      "installed_at": "2026-05-26T19:44:59.743724685+00:00",
-      "updated_at": "2026-09-11T22:52:52.831239337+00:00",
-      "agents": [
-        "cursor",
-        "claude-code"
-      ],
-      "method": "copy",
-      "global": false,
-      "version": "1.0.0",
-      "catalog_label": "catalog"
-    },
-    "tool-github-cli": {
-      "name": "tool-github-cli",
-      "source": "local",
-      "content_hash": "b36231762adbde50b7d917887445a1d5b93c5beb124ebe04e1a1d3d2f5268fe4",
-      "installed_at": "2026-05-26T19:36:56.524686982+00:00",
-      "updated_at": "2026-09-11T22:52:52.842566860+00:00",
+      "content_hash": "9bf3a4aeb34414b3e2622cd6ac667dc71dcc651c1fbc8110eb9d84607da5465d",
+      "installed_at": "2026-05-26T19:36:56.522732082+00:00",
+      "updated_at": "2026-09-11T22:52:52.839349348+00:00",
       "agents": [
         "cursor",
         "claude-code"
@@ -61,72 +31,27 @@
       "version": "1.0.0",
       "catalog_label": "catalog"
     },
-    "ds-debug": {
-      "name": "ds-debug",
-      "source": "local",
-      "content_hash": "0f4b85c0fd6517468da47a455562ecc1a5c4080243605a7ce371b17cb76139ae",
-      "installed_at": "2026-09-25T16:30:31.012249755+00:00",
-      "updated_at": "2026-09-25T16:30:31.014284521+00:00",
-      "agents": [
-        "cursor",
-        "claude-code"
-      ],
-      "method": "copy",
-      "global": false,
-      "version": "1.0.0",
-      "catalog_label": "catalog"
-    },
-    "proj-specs-architecture": {
-      "name": "proj-specs-architecture",
-      "source": "local",
-      "content_hash": "9227e4f49ba11e6a58ea67a06bcffd82aae12c8e1da3bbf2a282dfc42148135e",
-      "installed_at": "2026-05-26T19:44:59.740662946+00:00",
-      "updated_at": "2026-09-11T22:52:52.814714765+00:00",
-      "agents": [
-        "cursor",
-        "claude-code"
-      ],
-      "method": "copy",
-      "global": false,
-      "version": "1.0.0",
-      "catalog_label": "catalog"
-    },
-    "ds-template-workflow": {
-      "name": "ds-template-workflow",
-      "source": "local",
-      "content_hash": "79a0b4e33bf0e80034aecbc267270d44933b72b2775bff93c74e113099952938",
-      "installed_at": "2026-09-11T22:52:52.805517920+00:00",
-      "updated_at": "2026-09-25T16:30:31.022605617+00:00",
-      "agents": [
-        "claude-code",
-        "cursor"
-      ],
-      "method": "copy",
-      "global": false,
-      "version": "1.0.0",
-      "catalog_label": "catalog"
-    },
-    "proj-specs-changes": {
-      "name": "proj-specs-changes",
-      "source": "local",
-      "content_hash": "ae3ac6c6fecee7374e0286db185556ffed2f8d20b74c269880ad37b3d3d6cfd8",
-      "installed_at": "2026-05-26T19:44:59.745381195+00:00",
-      "updated_at": "2026-09-15T01:16:12.796776830+00:00",
-      "agents": [
-        "cursor",
-        "claude-code"
-      ],
-      "method": "copy",
-      "global": false,
-      "version": "1.0.0",
-      "catalog_label": "catalog"
-    },
     "proj-specs-audits": {
       "name": "proj-specs-audits",
       "source": "local",
       "content_hash": "c8e9d6398bbd5681c0603b4dce937ad6f8101dbbb0b224cf06bd2096ca99b781",
       "installed_at": "2026-05-26T19:44:59.746510979+00:00",
       "updated_at": "2026-09-11T22:52:52.818480834+00:00",
+      "agents": [
+        "cursor",
+        "claude-code"
+      ],
+      "method": "copy",
+      "global": false,
+      "version": "1.0.0",
+      "catalog_label": "catalog"
+    },
+    "ds-train": {
+      "name": "ds-train",
+      "source": "local",
+      "content_hash": "47877ece5f3f599bb9223a892c079dddc43addd3a1f25720d128178f2704dfe5",
+      "installed_at": "2026-09-28T15:04:28.383220429+00:00",
+      "updated_at": "2026-09-28T15:04:28.384359568+00:00",
       "agents": [
         "cursor",
         "claude-code"
@@ -151,12 +76,12 @@
       "version": "1.0.0",
       "catalog_label": "catalog"
     },
-    "tool-databricks": {
-      "name": "tool-databricks",
+    "tool-github-cli": {
+      "name": "tool-github-cli",
       "source": "local",
-      "content_hash": "9bf3a4aeb34414b3e2622cd6ac667dc71dcc651c1fbc8110eb9d84607da5465d",
-      "installed_at": "2026-05-26T19:36:56.522732082+00:00",
-      "updated_at": "2026-09-11T22:52:52.839349348+00:00",
+      "content_hash": "b36231762adbde50b7d917887445a1d5b93c5beb124ebe04e1a1d3d2f5268fe4",
+      "installed_at": "2026-05-26T19:36:56.524686982+00:00",
+      "updated_at": "2026-09-11T22:52:52.842566860+00:00",
       "agents": [
         "cursor",
         "claude-code"
@@ -173,6 +98,96 @@
       "installed_at": "2026-09-11T22:52:52.810513120+00:00",
       "updated_at": "2026-09-11T22:52:52.810513120+00:00",
       "agents": [
+        "claude-code"
+      ],
+      "method": "copy",
+      "global": false,
+      "version": "1.0.0",
+      "catalog_label": "catalog"
+    },
+    "proj-specs-architecture": {
+      "name": "proj-specs-architecture",
+      "source": "local",
+      "content_hash": "9227e4f49ba11e6a58ea67a06bcffd82aae12c8e1da3bbf2a282dfc42148135e",
+      "installed_at": "2026-05-26T19:44:59.740662946+00:00",
+      "updated_at": "2026-09-11T22:52:52.814714765+00:00",
+      "agents": [
+        "cursor",
+        "claude-code"
+      ],
+      "method": "copy",
+      "global": false,
+      "version": "1.0.0",
+      "catalog_label": "catalog"
+    },
+    "proj-specs-changes": {
+      "name": "proj-specs-changes",
+      "source": "local",
+      "content_hash": "ae3ac6c6fecee7374e0286db185556ffed2f8d20b74c269880ad37b3d3d6cfd8",
+      "installed_at": "2026-05-26T19:44:59.745381195+00:00",
+      "updated_at": "2026-09-15T01:16:12.796776830+00:00",
+      "agents": [
+        "cursor",
+        "claude-code"
+      ],
+      "method": "copy",
+      "global": false,
+      "version": "1.0.0",
+      "catalog_label": "catalog"
+    },
+    "ds-template-workflow": {
+      "name": "ds-template-workflow",
+      "source": "local",
+      "content_hash": "fc07db73fcf7b0aa46ee1a81f44813932c182bbd8ad3eed7099a61010a015601",
+      "installed_at": "2026-09-11T22:52:52.805517920+00:00",
+      "updated_at": "2026-09-28T15:04:28.393330771+00:00",
+      "agents": [
+        "claude-code",
+        "cursor"
+      ],
+      "method": "copy",
+      "global": false,
+      "version": "1.0.0",
+      "catalog_label": "catalog"
+    },
+    "ds-debug": {
+      "name": "ds-debug",
+      "source": "local",
+      "content_hash": "0f4b85c0fd6517468da47a455562ecc1a5c4080243605a7ce371b17cb76139ae",
+      "installed_at": "2026-09-25T16:30:31.012249755+00:00",
+      "updated_at": "2026-09-25T16:30:31.014284521+00:00",
+      "agents": [
+        "cursor",
+        "claude-code"
+      ],
+      "method": "copy",
+      "global": false,
+      "version": "1.0.0",
+      "catalog_label": "catalog"
+    },
+    "proj-specs-testing": {
+      "name": "proj-specs-testing",
+      "source": "local",
+      "content_hash": "27f6d9f1ac674dd1ced859b733569e505abd5dd9c7ddcd320907dfc0193f5381",
+      "installed_at": "2026-05-26T19:44:59.742779566+00:00",
+      "updated_at": "2026-09-11T22:52:52.835103470+00:00",
+      "agents": [
+        "cursor",
+        "claude-code"
+      ],
+      "method": "copy",
+      "global": false,
+      "version": "1.0.0",
+      "catalog_label": "catalog"
+    },
+    "proj-specs-debug": {
+      "name": "proj-specs-debug",
+      "source": "local",
+      "content_hash": "c3d2d55593bb08b0c4b78e6357fd641923703cd8555d31ddb90352815a620f8a",
+      "installed_at": "2026-05-26T19:44:59.743724685+00:00",
+      "updated_at": "2026-09-11T22:52:52.831239337+00:00",
+      "agents": [
+        "cursor",
         "claude-code"
       ],
       "method": "copy",

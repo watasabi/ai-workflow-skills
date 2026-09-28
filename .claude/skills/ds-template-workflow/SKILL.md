@@ -114,7 +114,7 @@ uv run pytest tests/
 
 ## Making changes: use ds-change
 
-For any non-trivial change (new notebook deliverable, query, feature, model, pipeline step), follow the **ds-change** skill: one short note in `docs/changes/YYYY-MM-DD-<slug>.md`, implement in the folders above, verify, then update `CHANGELOG.md`.
+For any non-trivial change (new notebook deliverable, query, feature, model, pipeline step), follow the **ds-change** skill: one short note in `docs/changes/YYYY-MM-DD-<slug>.md`, implement in the folders above, verify, then update `CHANGELOG.md`. For training or retraining a model specifically, use **ds-train** instead — it's `ds-change` with the concrete sklearn/Optuna/MLflow and PyTorch/Lightning patterns for `notebooks/training/` and `notebooks/modeling/`.
 
 When something is broken or a metric looks wrong, use the **ds-debug** skill.
 
